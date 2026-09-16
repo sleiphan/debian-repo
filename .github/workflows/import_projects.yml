@@ -27,8 +27,9 @@ jobs:
           private-key: ${{ secrets.PACKAGES_ACCESS_PRIVATE_KEY }}
           owner: sleiphan
           repositories: |
-            ctools
             blackhole-session-provider
+            ctools
+            mcon
 
       - name: Fix workspace permissions
         run: |
@@ -46,8 +47,9 @@ jobs:
           mkdir -p incoming
 
           repos=(
-            sleiphan/ctools
             sleiphan/blackhole-session-provider
+            sleiphan/ctools
+            sleiphan/mcon
           )
 
           for repo in "${repos[@]}"; do
