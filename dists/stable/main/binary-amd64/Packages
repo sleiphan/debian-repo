@@ -57,30 +57,31 @@ Installed-Size: 71
 
 Package: libmcon-dev
 Architecture: amd64
-Depends: libctools-dev, libmcon0 (= 0.0.1)
+Depends: libmcon0 (= 0.0.2)
 Priority: optional
 Section: libdevel
-Filename: pool/main/libm/libmcon-dev/libmcon-dev_0.0.1_amd64.deb
-Size: 3004
-SHA256: 79ae1194dcc2a25fc6f5d79a2028573398e1c73a4e65489a696b938b00b86963
-SHA1: 270ac9f6c3bc60b9985c0ae196218c83ff744d76
-MD5sum: 1ad1b31ea707f3a290cd5c264d32235a
+Filename: pool/main/libm/libmcon-dev/libmcon-dev_0.0.2_amd64.deb
+Size: 2978
+SHA256: ba31fddf7c9f02738271618b0f4bd20ce8f6e6761f91992d9d7df2eeb3deb76b
+SHA1: 88ab9c6e57552d640161b1b5071e203ff39eda1f
+MD5sum: ab8b11ded5552e087474b5a08c97ccc7
 Description: mcon built using CMake
 Maintainer: Sleiphan Dawn
-Version: 0.0.1
+Version: 0.0.2
 Installed-Size: 26
 
 Package: libmcon0
 Architecture: amd64
+Depends: libc6 (>= 2.7), liburing2 (>= 2.3)
 Priority: optional
 Section: libdevel
-Filename: pool/main/libm/libmcon0/libmcon0_0.0.1_amd64.deb
-Size: 10946
-SHA256: c7430322b4dae05504a56d0738c7360a9af825ad5cbe7180c4a9b7522bc3feb8
-SHA1: 0cd1e8bfd77a90bfb352e7c732ad6e8a390e074c
-MD5sum: 0da7c37a6382c5d67d3ed4693dcfad11
+Filename: pool/main/libm/libmcon0/libmcon0_0.0.2_amd64.deb
+Size: 11086
+SHA256: e60371d12f3d9dd8e3bdf27e3871cbd4599e28d771d9227e1820fd56bf2d0ca8
+SHA1: 30735f0f72d8d563d9d71cd9d70fea413137a269
+MD5sum: 9b45abc18bb63140d2858ad6a740f321
 Description: mcon built using CMake
 Maintainer: Sleiphan Dawn
-Version: 0.0.1
+Version: 0.0.2
 Installed-Size: 101
 
