@@ -55,3 +55,32 @@ Maintainer: Sleiphan Dawn
 Version: 0.0.11
 Installed-Size: 71
 
+Package: libmcon-dev
+Architecture: amd64
+Depends: libctools-dev, libmcon0 (= 0.0.1)
+Priority: optional
+Section: libdevel
+Filename: pool/main/libm/libmcon-dev/libmcon-dev_0.0.1_amd64.deb
+Size: 3004
+SHA256: 79ae1194dcc2a25fc6f5d79a2028573398e1c73a4e65489a696b938b00b86963
+SHA1: 270ac9f6c3bc60b9985c0ae196218c83ff744d76
+MD5sum: 1ad1b31ea707f3a290cd5c264d32235a
+Description: mcon built using CMake
+Maintainer: Sleiphan Dawn
+Version: 0.0.1
+Installed-Size: 26
+
+Package: libmcon0
+Architecture: amd64
+Priority: optional
+Section: libdevel
+Filename: pool/main/libm/libmcon0/libmcon0_0.0.1_amd64.deb
+Size: 10946
+SHA256: c7430322b4dae05504a56d0738c7360a9af825ad5cbe7180c4a9b7522bc3feb8
+SHA1: 0cd1e8bfd77a90bfb352e7c732ad6e8a390e074c
+MD5sum: 0da7c37a6382c5d67d3ed4693dcfad11
+Description: mcon built using CMake
+Maintainer: Sleiphan Dawn
+Version: 0.0.1
+Installed-Size: 101
+
