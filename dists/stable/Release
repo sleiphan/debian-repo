@@ -2,19 +2,19 @@ Origin: Personal Repository
 Label: Personal Repository
 Suite: stable
 Codename: stable
-Date: Thu, 17 Sep 2026 10:08:55 UTC
+Date: Thu, 08 Oct 2026 17:06:24 UTC
 Architectures: amd64
 Components: main
 Description: A repository of my personal packages
 MD5Sum:
- d973ccd72030c9dbff8d6940931d2825 2897 main/binary-amd64/Packages
- fa719bc74b8fd2570e892c4e939b15cb 1050 main/binary-amd64/Packages.gz
+ 040fb250cf00d8ad95906eca4ff6e967 2897 main/binary-amd64/Packages
+ 89f7c45c7dc3f46d277911d0bf8d032f 1051 main/binary-amd64/Packages.gz
  7b4b0a6a161cf68fdc1120362abc1b57 157 main/binary-amd64/Release
 SHA1:
- a76dafe9593cad8c81073155f662e23dc5550ecd 2897 main/binary-amd64/Packages
- 1991951c9e3c5d74dbc0eda573f67f5b0f8d76aa 1050 main/binary-amd64/Packages.gz
+ 64e740383f39b2eb5bec0623f8055f5ba86f145c 2897 main/binary-amd64/Packages
+ 5c5f6a0c37ed9dc005adc44bf857e5e3c279c24e 1051 main/binary-amd64/Packages.gz
  b3d867c2c322ad673f3b90361a9d0f6e105b2085 157 main/binary-amd64/Release
 SHA256:
- c9a0e6230c85397910e7fdf47802696790d952229a67d840b85e75c458aa1c2b 2897 main/binary-amd64/Packages
- f2ede03d4bff21d6078353453d0412e5a46bd29cc082536f8a5293bb0b10a51c 1050 main/binary-amd64/Packages.gz
+ 37b5d26285b560101a77aca9b9dde8f2c81db436e95f553009f76c35ee050053 2897 main/binary-amd64/Packages
+ 6f23829c58956d073b261675e2bd5a1f62babb7c129b21dd384cb73d318b8c40 1051 main/binary-amd64/Packages.gz
  6c52aeb6241972cd8a38d4bf4009956ebc7a2d61f544844836bf8b04cae5a850 157 main/binary-amd64/Release
