@@ -5,35 +5,35 @@ Origin: Personal Repository
 Label: Personal Repository
 Suite: stable
 Codename: stable
-Date: Thu, 08 Oct 2026 17:06:24 UTC
+Date: Fri, 11 Dec 2026 13:52:58 UTC
 Architectures: amd64
 Components: main
 Description: A repository of my personal packages
 MD5Sum:
- 040fb250cf00d8ad95906eca4ff6e967 2897 main/binary-amd64/Packages
- 89f7c45c7dc3f46d277911d0bf8d032f 1051 main/binary-amd64/Packages.gz
+ f1830cc70dc0f860e07b387ee9376b3e 2897 main/binary-amd64/Packages
+ a70195000a8235d2d431c9bd64d2bce8 1053 main/binary-amd64/Packages.gz
  7b4b0a6a161cf68fdc1120362abc1b57 157 main/binary-amd64/Release
 SHA1:
- 64e740383f39b2eb5bec0623f8055f5ba86f145c 2897 main/binary-amd64/Packages
- 5c5f6a0c37ed9dc005adc44bf857e5e3c279c24e 1051 main/binary-amd64/Packages.gz
+ 3801c26eaa1f213cb98d1fa57f62b4ff65cae537 2897 main/binary-amd64/Packages
+ d1d332a72612e7bc8c5d662cdb3bfbe43e9d5497 1053 main/binary-amd64/Packages.gz
  b3d867c2c322ad673f3b90361a9d0f6e105b2085 157 main/binary-amd64/Release
 SHA256:
- 37b5d26285b560101a77aca9b9dde8f2c81db436e95f553009f76c35ee050053 2897 main/binary-amd64/Packages
- 6f23829c58956d073b261675e2bd5a1f62babb7c129b21dd384cb73d318b8c40 1051 main/binary-amd64/Packages.gz
+ 60eaaebfa982c8cf2260eda66f92d4aed708a96e1300fc93dbb7a19b4730db47 2897 main/binary-amd64/Packages
+ 6f850d98f84151bc97185f28f0db023038f2bf4e6d8dd16729d84fb487a33419 1053 main/binary-amd64/Packages.gz
  6c52aeb6241972cd8a38d4bf4009956ebc7a2d61f544844836bf8b04cae5a850 157 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEA4u/VH4RzIc4H5DWf+Q6zrtg1ekFAmrHzZAACgkQf+Q6zrtg
-1emQLg//W49tijIzSTWh1F8KSFjvs/G0ic1/woX+u/ToJ/vvnuEKWwWQLKrt1G8D
-Gmjb25XAiGtJ1fpdbfOkRmU5EecMA2tIi/q8YpvbgxHSvkXuw39GdJ7W0Ed6Pny5
-bz7WFKtCZT+jbzD4y5F9OOsmVGTquqGgyXlRnWnBeEZ6zMuAynzVGJutsVmUxLGU
-B9XBoEiCoO0dzZbXAQ1dKI/O5m6a9mCghDQopj/VPlYVIeKrUj87gEc4sgt50y0Y
-bEoyN/EveHWj233B9yYu/aPshH487jk5l0k+Fui/+DvRLLzGcjo8uW42jGtKXIvg
-NdalyCEkR72mbfOvcOkx+4YvuU1c8g4yZHnz1tsoXFe96UOu+gbp7NI4KALoSGEj
-rMe9ruekh+KFzye/4Y6q+JHHgc13D4lf+StQfMSZuYRtR/aGvg0vhzf2yr0CVG7J
-7mD0H/RJbqYQWRUM+J0EAnjmMcEFTxHrj4fVJGZFFysU2m4M2LdG48KPBKm4ZFq7
-uR/JyGpXvCUysaOxTCKJmdUddrj6Qb1kXqmQyVryd0Sb6us80erNGjyQ0mvS5ndC
-Q/MgrpwvPD/ZPAHiCWsR8w603b6lzrp8+FYhO/7vgQlD9mR/jdp7JQZe1SGheNCU
-HfSLqaNl34iEtbk+lKEsTFK6T2DAUJnFqUrrUWkwA03iTfmREVk=
-=HvGY
+iQIzBAEBCgAdFiEEA4u/VH4RzIc4H5DWf+Q6zrtg1ekFAmscADoACgkQf+Q6zrtg
+1elvPRAAmcCWewwhcqbUCuI3KUBcXf9sAij6Oe7GhmxEIXxpAIPFNFWpva479uZW
+plj9w75AxFZI/FLExIP5e3B/U5lhswaLI+eGbGlpW5WySk+lKmMTuUv3lgwC/jvs
+TBd/9Sv2O02d8jq3rPmpeDMrmS6HRsyDI3XQ2rrY1txcLI+dHSxjg+ZM0yfLcWKv
+GtD53GTWRHJUo0QbSMsyX1SxNHgEo34dxVbdIE93mm13hzZMgLOIT+Q8qzdFJz69
+ZJw+RttMkCz+yWjZ7zm/vuQ433habbWN4/7OKBefx8qEIZnK8dG3fQ1MBmnF/uOh
+hmIUQCp2YDSCIVvIS4Fmvxk99Hkk3Tj1DkP64WYQZRywPSpZBAOGrI8jzNPVHDqQ
+w+we/bAVRbsFU5J/G5th8/fsvtDnzZ+NMrMu2NeaUuQO+QScaVz1H13WkffHG1rf
+14/1fR/D4NAXg5Xnz03MAw6eESEYLx652S4rqoA8Fa4mrKGjtpdBqzwNURZG1ZvW
+jXoV3jw89QLttn3cnDsiZ8kvSxRuMtt29sc1Q/lR5svfBrQxqITJXR8bpeUSOEMH
+Kw71yKKxsLxh1xb6rCYRfl3Ufr77AetzcslqQI/4NPD7Z5gcgI7se6kH/7pPgLrs
+muCRvDMtYizVPdOUQFy116EWxlmLkzfoV2QpQKk3yxUMMg9CJgM=
+=6ls4
 -----END PGP SIGNATURE-----
